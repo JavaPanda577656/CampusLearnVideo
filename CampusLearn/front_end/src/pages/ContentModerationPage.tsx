@@ -69,10 +69,10 @@ const ContentModerationPage: React.FC = () => {
     
     // Mock Data
     const initialContent: ContentItem[] = [
-        { id: 1, fileName: 'SEN381, Slide 1.pdf', uploader: 'Eva', lastUpdated: '1 hours ago', isSelected: false },
-        { id: 2, fileName: 'SEN381, Slide 2.pdf', uploader: 'Eva', lastUpdated: '1 hours ago', isSelected: false },
-        { id: 3, fileName: 'SEN381, Slide 3.pdf', uploader: 'Eva', lastUpdated: '1 hours ago', isSelected: false },
-        { id: 4, fileName: 'SEN381, Slide 4.pdf', uploader: 'Eva', lastUpdated: '1 hours ago', isSelected: false },
+        { id: 1, fileName: 'SEN381, Slide 1.pdf', uploader: 'Carl Hart', lastUpdated: '1 min ago', isSelected: false },
+        { id: 2, fileName: 'SEN381, Slide 2.pdf', uploader: 'Carl Hart', lastUpdated: '1 min ago', isSelected: false },
+        { id: 3, fileName: 'SEN381, Slide 3.pdf', uploader: 'Carl Hart', lastUpdated: '1 min ago', isSelected: false },
+        { id: 4, fileName: 'SEN381, Slide 4.pdf', uploader: 'Carl Hart', lastUpdated: '1 min ago', isSelected: false },
         // Add more mock data for scrolling, if needed
         { id: 5, fileName: 'INF245, Chapter 1.pdf', uploader: 'Leo', lastUpdated: '2 days ago', isSelected: false },
     ];
